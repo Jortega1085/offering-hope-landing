@@ -297,3 +297,40 @@ button:focus-visible,
   .way-body { font-size: 17px; }
   .way-actions { gap: 4px 22px; }
 }
+
+/* ---------- Massage therapy ---------- */
+ul.outcomes.massage-details { list-style: none; }
+.booking-note {
+  font-family: var(--serif); font-style: italic; font-size: 17px; line-height: 1.55;
+  color: var(--ink-soft); text-align: center; max-width: 42ch; margin: 18px auto 0;
+}
+.massage-voices .massage-quote {
+  border-left: 2px solid var(--gold); padding: 2px 0 2px 20px; margin: 22px 0;
+}
+.massage-voices .massage-quote p {
+  font-family: var(--serif); font-size: 19px; line-height: 1.65; color: var(--ink-soft); margin: 0 0 10px;
+}
+.massage-voices .massage-quote cite {
+  font-family: var(--sans); font-style: normal; font-size: 12px;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-deep);
+}
+.massage-quote details { margin: 0; }
+.massage-quote details summary {
+  list-style: none; cursor: pointer; font-family: var(--serif); font-size: 19px;
+  line-height: 1.65; color: var(--ink-soft);
+}
+.massage-quote details summary::-webkit-details-marker { display: none; }
+.massage-quote details summary::marker { content: ""; }
+.massage-quote .quote-read {
+  display: block; font-family: var(--sans); font-size: 11px; font-weight: 500;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-deep);
+  margin-top: 8px; text-decoration: underline; text-underline-offset: 3px;
+}
+.massage-quote details[open] .quote-teaser { display: none; }
+.massage-quote details[open] .quote-read { display: none; }
+.massage-quote details[open] summary { margin-bottom: 12px; cursor: default; }
+@media (max-width: 640px) {
+  .massage-voices .massage-quote p,
+  .massage-quote details summary { font-size: 17px; }
+  .massage-voices .massage-quote { padding-left: 16px; }
+}
